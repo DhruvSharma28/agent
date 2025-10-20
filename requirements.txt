@@ -1,0 +1,24 @@
+# --- CORE FRAMEWORKS ---
+google-adk>=1.15.1
+langchain>=0.2.14
+langchain-openai>=0.1.8
+python-a2a>=0.3.1
+
+# --- LLM & AI MODEL CLIENTS ---
+openai>=1.33.0
+google-genai>=0.3.0
+
+# --- GOOGLE CLOUD SDKs ---
+google-cloud-storage>=2.17.0
+google-cloud-core>=2.4.1
+
+# --- ENVIRONMENT & UTILITIES ---
+python-dotenv>=1.0.1
+pydantic>=2.8.2
+requests>=2.32.3
+rich>=13.7.1
+
+# --- OPTIONAL (logging, async, etc.) ---
+tqdm
+uvicorn
+fastapi
